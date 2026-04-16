@@ -1,0 +1,66 @@
+<section class="lp-section lp-services">
+  <div class="lp-services-head lp-reveal">
+    <div class="lp-section-tag">What We Do</div>
+    <h2 class="lp-section-h">Everything you need, <span class="lp-grad-text">printed right.</span></h2>
+    <p class="lp-section-p">Whether you need one shirt or a thousand, a DTF transfer or a full garment run — we handle it all with the same attention to detail.</p>
+  </div>
+  <div class="lp-services-grid">
+    <div class="lp-scard lp-reveal lp-d1">
+      <div class="lp-scard-icon">🎨</div>
+      <h3>DTF Transfers</h3>
+      <p>Print-ready heat transfers for any garment type. Full colour, soft feel, wash durable. Send us your artwork and we'll send you transfer-ready prints.</p>
+      <div class="lp-scard-tag">Most popular</div>
+    </div>
+    <div class="lp-scard lp-reveal lp-d2">
+      <div class="lp-scard-icon">👕</div>
+      <h3>Custom T-Shirts</h3>
+      <p>Single pieces or bulk runs — your design on quality tees. Perfect for events, businesses, sports teams, and personal orders.</p>
+      <div class="lp-scard-tag">No minimum</div>
+    </div>
+    <div class="lp-scard lp-reveal lp-d3">
+      <div class="lp-scard-icon">🧥</div>
+      <h3>Hoodies &amp; Sweats</h3>
+      <p>Premium custom hoodies with full-colour prints. Ideal for teams, brands, schools, and anyone who wants their logo looking sharp all year.</p>
+      <div class="lp-scard-tag">Bulk discounts</div>
+    </div>
+    <div class="lp-scard lp-reveal lp-d1">
+      <div class="lp-scard-icon">🧢</div>
+      <h3>Caps &amp; Headwear</h3>
+      <p>Branded caps, beanies, and headwear with custom prints or patches. Great for outdoor brands, sports clubs, and corporate gifting.</p>
+      <div class="lp-scard-tag">Fast turnaround</div>
+    </div>
+    <div class="lp-scard lp-reveal lp-d2">
+      <div class="lp-scard-icon">🦺</div>
+      <h3>Workwear &amp; Uniforms</h3>
+      <p>Professional branded workwear for your whole team. Durable prints built to handle the job site, kitchen, or wherever your team works.</p>
+      <div class="lp-scard-tag">Team orders</div>
+    </div>
+    <div class="lp-scard lp-reveal lp-d3">
+      <div class="lp-scard-icon">✂️</div>
+      <h3>Stickers &amp; Labels</h3>
+      <p>Custom cut stickers, labels, and decals. Waterproof, vibrant, and built to last. Perfect for products, packaging, and promotions.</p>
+      <div class="lp-scard-tag">Any shape</div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  const els = document.querySelectorAll('.lp-reveal');
+  if(!els.length) return;
+  const obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('lp-visible'); obs.unobserve(e.target); } });
+  },{threshold:0.1});
+  els.forEach(function(el){ obs.observe(el); });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "LAB Services",
+  "tag": "div",
+  "class": "lab-services-wrapper",
+  "settings": [],
+  "presets": [{ "name": "LAB Services" }]
+}
+{% endschema %}
